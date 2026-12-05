@@ -48,7 +48,7 @@ In deep learning-based **Prognostics and Health Management (PHM)**, vibration si
 
 ---
 
-## 🧠 Methodology Overview (APReLU & ResNet-APReLU)
+## ⚙️ Methodology Overview (APReLU & ResNet-APReLU)
 
 <p align="center">
   <img src="fig3.png" alt="Fig. 3. Architecture of APReLU and ResNet-APReLU" width="85%">
